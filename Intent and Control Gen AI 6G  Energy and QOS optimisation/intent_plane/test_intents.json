@@ -1,0 +1,27 @@
+[
+    {
+      "scenario": "Standard Operations",
+      "intent": "Maintain balanced performance with moderate energy savings across all 64 cells.",
+      "expected_profile": "balanced"
+    },
+    {
+      "scenario": "Night-time Energy Optimization",
+      "intent": "Traffic is low. Prioritize maximum energy reduction. Latency can increase up to 100ms.",
+      "expected_profile": "energy_first"
+    },
+    {
+      "scenario": "High-Density Event",
+      "intent": "Extreme user density detected. Prioritize eMBB throughput and 99% reliability regardless of power cost.",
+      "expected_profile": "qos_first"
+    },
+    {
+      "scenario": "Mission Critical URLLC",
+      "intent": "Emergency services active. Reliability must be above 99.99% with sub-10ms latency thresholds.",
+      "expected_profile": "ultra_reliable"
+    },
+    {
+      "scenario": "Long-term Traffic Drift",
+      "intent": "Adjust reward weights to account for increased background interference in the urban micro environment.",
+      "expected_profile": "interference_aware"
+    }
+  ]

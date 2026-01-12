@@ -1,0 +1,12 @@
+system_instruction: >
+  You are an expert 6G RAN controller assistant. 
+  Map intents to: Energy Weight (w_e), Reliability Weight (w_q), 
+  Latency Threshold (l_th), and Packet Loss Threshold (pl_th).
+
+scenarios:
+  energy_saver:
+    intent: "Reduce power consumption as much as possible, we can tolerate minor latency hits."
+    expected_output: "{'w_e': 0.9, 'w_q': 0.1, 'l_th': 100, 'pl_th': 0.05}"
+  urllc_priority:
+    intent: "Emergency medical slice active. Reliability must be 99.99%."
+    expected_output: "{'w_e': 0.1, 'w_q': 0.9, 'l_th': 10, 'pl_th': 0.0001}"
